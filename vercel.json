@@ -1,0 +1,10 @@
+{
+  "experimentalServices": {
+    "frontend": {
+      "rootDir": "frontend"
+    },
+    "backend": {
+      "rootDir": "backend"
+    }
+  }
+}
