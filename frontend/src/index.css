@@ -457,3 +457,62 @@ body::before {
   0% { transform: rotate(0deg); }
   100% { transform: rotate(360deg); }
 }
+
+/* Mobile Responsiveness Updates */
+@media (max-width: 768px) {
+  .app-container {
+    padding: 1.5rem 1rem;
+  }
+  .header {
+    margin-bottom: 2.5rem;
+  }
+  .header h1 {
+    font-size: 2.5rem;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  .glass-panel {
+    padding: 1.5rem;
+  }
+  .map-container {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+  .header p {
+    font-size: 1rem;
+  }
+  .event-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .stat-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+  .stat-icon {
+    margin: 0 auto;
+  }
+  .events-timeline {
+    padding-left: 2rem;
+  }
+  .event-dot {
+    left: -2.15rem;
+    width: 12px;
+    height: 12px;
+    top: 1.3rem;
+  }
+  .log-sheet {
+    border-radius: 8px;
+  }
+  .map-container {
+    height: 300px;
+  }
+}
